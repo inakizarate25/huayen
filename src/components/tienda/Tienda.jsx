@@ -37,7 +37,7 @@ export default function Tienda() {
         <div className="tienda-columna">
           <img className="tienda-img" src={reels} alt="Reels" />
           {!isMobile && (
-            <a href="http://www.huayenflyfishing.com.ar">
+            <a href="https://huayenflyfishing.com.ar">
               <div className="boton tienda-boton">Visitar la Tienda</div>
               <Analytics />
             </a>
@@ -53,7 +53,7 @@ export default function Tienda() {
           <img className="tienda-img" src={lineas} alt="Líneas" />
         </div>
         {isMobile && (
-          <a href="http://www.huayenflyfishing.com.ar">
+          <a href="http://huayenflyfishing.com.ar">
             <div className="boton tienda-boton">Visitar la Tienda</div>
             <Analytics />
           </a>

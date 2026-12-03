@@ -47,7 +47,7 @@ function Navbar() {
           Experiencias
         </button>
         <a
-          href="https://www.huayenflyfishing.com.ar"
+          href="https://huayenflyfishing.com.ar"
           target="_blank"
           rel="noopener noreferrer"
           className="nav-link"
